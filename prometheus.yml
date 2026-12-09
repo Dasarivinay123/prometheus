@@ -31,7 +31,7 @@ scrape_configs:
         labels:
           app: "prometheus"
 
-      - targets: ["100.52.225.227:9100"]
+      - targets: ["172.31.20.207:9100"]
        # The label name is added as a label `label_name=<label_value>` to any timeseries scraped from this config.
         labels:
           app: "node-1"
